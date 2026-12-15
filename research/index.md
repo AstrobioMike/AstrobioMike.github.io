@@ -63,7 +63,7 @@ My current role is as a principal investigator in bioinformatics at the [Nationa
 ## Software
 
 ### [GToTree](https://github.com/AstrobioMike/GToTree/wiki){:target="_blank"}
-* Genome-level evolutionary inference (i.e. phylogenomics) is becoming an increasingly essential step in many biologists’ work. [GToTree](https://github.com/AstrobioMike/GToTree/wiki/what-is-gtotree%3F){:target="_blank"} is a comprehensive, user-friendly workflow for phylogenomics that greatly simplifies the computational work required of researchers to generate phylogenomic trees.<br>[Code](https://github.com/AstrobioMike/GToTree){:target="_blank"}; [Publication](https://doi.org/10.1093/bioinformatics/btz188){:target="_blank"}; [Wiki](https://github.com/AstrobioMike/GToTree/wiki){:target="_blank"}
+* Genome-level evolutionary inference (i.e. phylogenomics) is becoming an increasingly essential step in many biologists’ work. [GToTree](https://github.com/AstrobioMike/GToTree/wiki/what-is-gtotree%3F){:target="_blank"} is a comprehensive, user-friendly workflow for phylogenomics that greatly simplifies the computational work required of researchers to generate phylogenomic trees.<br>[Code](https://github.com/AstrobioMike/GToTree){:target="_blank"}; [Publication (v1)](https://doi.org/10.1093/bioinformatics/btz188){:target="_blank"}; [Publication (v2)](https://doi.org/10.64898/2026.12.10.772863){:target="_blank"}; [Wiki](https://github.com/AstrobioMike/GToTree/wiki){:target="_blank"}
 
 ### [Bioinformatics Tools (bit)](https://github.com/AstrobioMike/bit#bioinformatics-tools-bit){:target="_blank"}
 * [bit](https://github.com/AstrobioMike/bit#bioinformatics-tools-bit){:target="_blank"} holds a collection of scripts and small programs I've written over time that I use frequently enough that it's been worth it for me to package them through [conda](https://conda.io/docs/){:target="_blank"} to make them available to me and others anywhere.<br>[Code](https://github.com/AstrobioMike/bit#bioinformatics-tools-bit){:target="_blank"}; [Documentation](https://github.com/AstrobioMike/bit#bioinformatics-tools-bit){:target="_blank"}
@@ -314,6 +314,14 @@ Walworth, N.G., Fu, F.-X., Webb, E.A., Saito, M.A., Moran, D., McIlvin, M.R., **
 <hr style="height:10px; visibility:hidden;" />
 #### **Software, platforms, workflows, and education**
 
+<a name="Lee_2026_GToTree"></a>
+<div style="float: right; padding-left: 15px" class='altmetric-embed' data-badge-type='donut' data-link-target='_blank' data-doi="10.64898/2026.12.10.772863"></div>
+
+**Lee, M.D.** (2026). [GToTree v2: a user-friendlier workflow for phylogenomics](https://doi.org/10.64898/2026.12.10.772863){:target="_blank"}. *Bioinformatics*.  
+[PDF download](https://www.biorxiv.org/content/10.64898/2026.12.10.772863v1.full.pdf){:target="_blank"}  
+[Software](https://github.com/AstrobioMike/GToTree){:target="_blank"} | [Documentation](https://astrobiomike.org/gtotree){:target="_blank"}
+
+
 <a name="Teichman_2023_biostats"></a>
 <div style="float: right; padding-left: 15px" class='altmetric-embed' data-badge-type='donut' data-link-target='_blank' data-doi="10.1093/biostatistics/kxad025"></div>
 
@@ -347,7 +355,6 @@ Overbey, E.G., Saravia-Butler, A.M., Zhang, Z., Rathi, K.S., Fogle, H., da Silve
 
 Eren, A.M., Kiefl, E., Shaiber, A., Veseli, E., Miller, S.E., Schechter, M.S., et al. (2020). [Community-led, integrated, reproducible multi-omics with anvi’o](https://www.nature.com/articles/s41564-020-00834-3){:target="_blank"}. *Nature Microbiology*.  
 [PDF download](https://www.nature.com/articles/s41564-020-00834-3.pdf){:target="_blank"}
-
 
 <a name="Lee_2019_GToTree"></a>
 <div style="float: right; padding-left: 15px" class='altmetric-embed' data-badge-type='donut' data-link-target='_blank' data-doi="10.1101/512491"></div>
